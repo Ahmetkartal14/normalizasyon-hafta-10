@@ -1,0 +1,30 @@
+create database abc;
+go
+use abc;
+go
+
+
+create table ilce(
+kodu int primary key,
+ilce_adi varchar(20)
+)
+
+insert into ilce values(35,'izmir')
+
+
+
+create table il(
+kodu int primary key,
+il_adi varchar(20)
+)
+
+insert into il values(34,'istanbul')
+
+
+SELECT *
+FROM İL
+WHERE KOD=34
+
+
+
+
